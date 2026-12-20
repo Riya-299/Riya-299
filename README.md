@@ -4,22 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/Riya-299">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&height=70&lines=Hi+%F0%9F%91%8B,+I'm+Riya+Agrawal;%E2%9C%A6+Riya+Agrawal+%E2%9C%A6" alt="Riya Agrawal" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&height=70&lines=Hi+%F0%9F%91%8B,+I'm+Riya+Agrawal" alt="Riya Agrawal" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+%F0%9F%92%BB;Freelance+Full-Stack+Developer+%F0%9F%9A%80;Data+Analyst+%7C+Power+BI+Developer+%F0%9F%93%8A;Data+Scientist+%7C+ML+%26+NLP+%F0%9F%A7%A0;AWS+Certified+Cloud+Practitioner+%E2%98%81%EF%B8%8F" alt="Roles" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Power_BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Smart_India_Hackathon-2025-6366F1?style=for-the-badge" alt="SIH 2025" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Riya-299&color=A78BFA&style=flat-square&label=PROFILE+VIEWS" alt="views" />
 </p>
 
 ---
@@ -77,21 +67,11 @@
 ## 🤝 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/riya-agrawal-57047027a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:riyaagrawal1910@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://leetcode.com/u/3UYldqxnfo/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Riya-299&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya-299&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Riya-299&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:24243e,50:302b63,100:0f0c29" width="100%" alt="footer" />
